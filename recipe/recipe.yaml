@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-voyageai
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_voyageai-${{ version }}.tar.gz
-  sha256: 20b1c9294eebed711578432ada933233ed7deb0181960a556ffe93843321f270
+  sha256: 972beb20bf7db33ddcce64ebdc94c8c4894e2ef05c43ccf0e2c025ee4df3ef8b
 
 build:
   number: 0
